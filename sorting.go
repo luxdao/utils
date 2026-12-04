@@ -8,7 +8,7 @@ import (
 	"cmp"
 	"slices"
 
-	hashing "github.com/luxfi/crypto/hash"
+	hashing "lux.network/crypto/hash"
 )
 
 // TODO can we handle sorting where the Compare function relies on a codec?

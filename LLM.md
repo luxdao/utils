@@ -1,7 +1,7 @@
 # Hanzo Utils
 
 ## Overview
-Go module: github.com/luxfi/utils
+Go module: lux.network/utils
 
 ## Tech Stack
 - **Language**: Go

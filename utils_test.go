@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 
 	"github.com/stretchr/testify/require"
 )
